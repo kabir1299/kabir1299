@@ -80,12 +80,4 @@ I'm a Backend Software Engineer with close to 4 years of experience designing an
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kabir1299&show_icons=true&theme=default&hide_border=true" alt="Kabir's GitHub stats" />
-</p>
-
----
-
 <p align="center"><i>Open to Senior Software Engineer opportunities in backend and distributed systems engineering.</i></p>
